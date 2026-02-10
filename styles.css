@@ -65,6 +65,9 @@ body {
 .view-section.active { display: block; }
 .section-title { margin-bottom: 20px; color: var(--text-main); }
 .desc-text { color: #666; margin-bottom: 20px; }
+.api-link { margin-bottom: 20px; }
+.api-link a { color: #666; text-decoration: none; font-size: 0.9rem; }
+.api-link a:hover { color: var(--accent); }
 
 /* Inputs & Buttons */
 .input-group { margin-bottom: 20px; }
